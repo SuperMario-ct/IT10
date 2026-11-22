@@ -1,0 +1,19 @@
+.card-header,
+.card-body {
+    text-align: center;
+}
+
+.info {
+    text-align: left;
+    margin-top: 10px;
+}
+
+ul {
+    list-style-type: "- ";
+}
+
+.img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
