@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 5</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar bg-dark navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Gaming Club</a>
+                <div>
+                    <a class="nav-link d-inline text-white me-3" href="#about">About</a>
+                    <a class="nav-link d-inline text-white me-3" href="#activities">Activities</a>
+                    <a class="nav-link d-inline text-white me-3" href="#join">Join</a>
+                    <a class="btn btn-warning" href="#join">Join Us</a>
+                </div>
+            </div>
+        </nav>
+
+        <h1 class="text-center my-4">Campus Gaming Club</h1>
+    </header>
+
+    <main class="container">
+
+        <div id="slides" class="carousel slide mb-4" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#slides" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#slides" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#slides" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="yuro.png" class="d-block w-100 slide-img" alt="Yoru">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Yoru</h5>
+                        <p>Always dies first.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="reyna.png" class="d-block w-100 slide-img" alt="Reyna">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Reyna</h5>
+                        <p>One kill, types "ez".</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="chamber.png" class="d-block w-100 slide-img" alt="Chamber">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Chamber</h5>
+                        <p>Headshots only.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#slides" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#slides" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>We are students who like playing games together.</p>
+        </section>
+
+        <section id="activities">
+            <h2>Activities</h2>
+            <div class="cards">
+                <div class="card p-3">
+                    <h3>Game Night</h3>
+                    <p>We play every Friday.</p>
+                </div>
+                <div class="card p-3">
+                    <h3>Tournaments</h3>
+                    <p>We join school tournaments.</p>
+                </div>
+                <div class="card p-3">
+                    <h3>Coaching</h3>
+                    <p>We help new players.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="join">
+            <h2>Join</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" class="form-control mb-3" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" class="form-control mb-3" required>
+
+                <button type="submit" class="btn btn-dark">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3 mt-4">
+        <p class="m-0">Campus Gaming Club 2026</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
